@@ -1,0 +1,8 @@
+from where i will get the data from
+what if the api fails
+first 5min to spend clairfying the ps
+
+
+Frontend-heavy pagination loads all the data in a single API call, and the frontend displays it page by page using array slicing. It is suitable for small datasets.
+
+Backend-heavy pagination fetches only the required records for the current page using database operations like LIMIT and OFFSET (or skip and limit in MongoDB). It is more efficient and is the preferred approach for large datasets and production applications.
